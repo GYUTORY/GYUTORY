@@ -2,9 +2,10 @@
 
 백엔드 엔지니어
 
-Kubernetes와 인프라 자동화를 좋아합니다. 시스템을 안정적으로 운영하는 방법을 계속 찾고 있어요.
+Kubernetes와 인프라 자동화를 다루고, 안정적인 운영을 고민합니다.  
+Claude Code 같은 AI Agent로 문서 작성과 배포 검증을 자동화해서 씁니다.
 
-배운 걸 적어두는 공책 → **[gyutory.github.io/YGSTUDY](https://gyutory.github.io/YGSTUDY/)**
+배운 내용은 기술 블로그 **[YGSTUDY](https://gyutory.github.io/YGSTUDY/)** 에 문서로 기록합니다.
 
 ---
 
