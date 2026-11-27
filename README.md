@@ -23,9 +23,9 @@ Kubernetes와 인프라 자동화를 좋아합니다. 시스템을 안정적으�
 <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=git,github,postman,idea,vscode" height="36" alt="Tools"></a>
 
 `AI Agents`  
-<img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/claudecode-color.svg" height="36" alt="Claude Code">&nbsp;&nbsp;
-<img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/codex-color.svg" height="36" alt="Codex">&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/cursor/8a8a8a" height="36" alt="Cursor">
+<img src="https://raw.githubusercontent.com/GYUTORY/GYUTORY/main/icons/claude-code.svg" height="36" alt="Claude Code">&nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/GYUTORY/GYUTORY/main/icons/codex.svg" height="36" alt="Codex">&nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/GYUTORY/GYUTORY/main/icons/cursor.svg" height="36" alt="Cursor">
 
 - **Claude Code** — 코드 작성·리팩터링·리뷰의 주력 도구. 텔레그램 어시스턴트 봇(JARVIS)이 Claude Code CLI를 호출해 문서 작성, 채용공고 필터링, 배포 검증 같은 작업을 자동화합니다.
 - **Codex** — 코드 생성과 교차 검토에 병행해서 씁니다.
