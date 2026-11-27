@@ -22,6 +22,13 @@ Kubernetes와 인프라 자동화를 좋아합니다. 시스템을 안정적으�
 `Tools`  
 <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=git,github,postman,idea,vscode" height="36" alt="Tools"></a>
 
+`AI Agents`  
+**Claude Code** · **Codex** · Cursor
+
+- **Claude Code** — 코드 작성·리팩터링·리뷰의 주력 도구. 텔레그램 어시스턴트 봇(JARVIS)이 Claude Code CLI를 호출해 문서 작성, 채용공고 필터링, 배포 검증 같은 작업을 자동화합니다.
+- **Codex** — 코드 생성과 교차 검토에 병행해서 씁니다.
+- **Cursor** — YGSTUDY 문서의 작성 규칙을 `.cursorrules`로 관리합니다.
+
 ---
 
 <picture>
